@@ -1,5 +1,5 @@
-id: 'ci2511'
-name: 'NYDesign CI2511'
+id: 'ci2605'
+name: 'NYDesign CI2605'
 pdk: 'sky130A'
 end_date: '2026-11-10'
 project_dir: 'projects'

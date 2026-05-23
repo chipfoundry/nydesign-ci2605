@@ -5,7 +5,7 @@ The `cf` command needs to be run from within the virtual environment to avoid ar
 ## Quick Start
 
 ```bash
-cd /Users/jeffdi/Projects/nydesign/nydesign-ci2511
+cd /Users/jeffdi/Projects/nydesign/nydesign-ci2605
 source .venv/bin/activate
 cf --help
 ```
@@ -19,7 +19,7 @@ The system-wide `cf` command uses Python 3.9 which has an architecture mismatch 
 Add this to your `~/.zshrc`:
 
 ```bash
-alias cf='source /Users/jeffdi/Projects/nydesign/nydesign-ci2511/.venv/bin/activate && cf'
+alias cf='source /Users/jeffdi/Projects/nydesign/nydesign-ci2605/.venv/bin/activate && cf'
 ```
 
 Then you can run `cf` from anywhere, and it will automatically use the venv version.

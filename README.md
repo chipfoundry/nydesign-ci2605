@@ -3,9 +3,9 @@
 [![gds](../../actions/workflows/gds.yaml/badge.svg)](../../actions/workflows/gds.yaml)
 [![precheck](../../actions/workflows/precheck.yaml/badge.svg)](../../actions/workflows/precheck.yaml)
 
-# NYDesign CI2511
+# NYDesign CI2605
 
-Private Tiny Tapeout chip for NYDesign submitted on the ci2511 chipignite shuttle.
+Private Tiny Tapeout chip for NYDesign submitted on the ci2605 chipignite shuttle.
 
 - Visit https://tinytapeout.com for more information on the project and how to get involved.
 
