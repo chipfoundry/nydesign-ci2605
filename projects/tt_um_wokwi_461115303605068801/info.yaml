@@ -1,0 +1,48 @@
+# Tiny Tapeout project information (Wokwi project)
+project:
+  wokwi_id:     461115303605068801       # Set this to the ID of your Wokwi project (the number from the project's URL)
+  title:        "Full Adder"      # Project title
+  author:       "Sumaiya"      # Your name
+  discord:      ""      # Your discord username, for communication and automatically assigning you a Tapeout role (optional)
+  description:  "Simple Full Adder Schematic in Wokwi"      # One line description of what your project does
+  language:     "Wokwi" # other examples include SystemVerilog, Amaranth, VHDL, etc
+  clock_hz:     0       # Clock frequency in Hz (or 0 if not applicable)
+
+  # How many tiles your design occupies? A single tile is about 167x108 uM.
+  tiles: "1x1"          # Valid values: 1x1, 1x2, 2x2, 3x2, 4x2, 6x2 or 8x2
+
+
+# The pinout of your project. Leave unused pins blank. DO NOT delete or add any pins.
+pinout:
+  # Inputs
+  ui[0]: "IN0"
+  ui[1]: "IN1"
+  ui[2]: "IN2"
+  ui[3]: "a"
+  ui[4]: "b"
+  ui[5]: "c"
+  ui[6]: "d"
+  ui[7]: "e"
+
+  # Outputs
+  uo[0]: "OUT0"
+  uo[1]: "OUT1"
+  uo[2]: "a"
+  uo[3]: "b"
+  uo[4]: "c"
+  uo[5]: "d"
+  uo[6]: "e"
+  uo[7]: "f"
+
+  # Bidirectional pins
+  uio[0]: "a"
+  uio[1]: "b"
+  uio[2]: "c"
+  uio[3]: "d"
+  uio[4]: "e"
+  uio[5]: "f"
+  uio[6]: "g"
+  uio[7]: "h"
+
+# Do not change!
+yaml_version: 6

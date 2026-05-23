@@ -1,0 +1,212 @@
+============================================================
+TinyTapeout Project Processing Report
+============================================================
+Generated: 2026-05-23 09:08:50
+Working Directory: /Users/jeffdi/Projects/nydesign/nydesign-ci2605
+Input File: projects.txt
+
+
+============================================================
+📊 Processing Summary
+============================================================
+Total projects: 60
+✅ Successful: 0
+❌ Failed: 60
+
+============================================================
+📋 Detailed Failure Report
+============================================================
+
+❌ Invalid URLs (3):
+   These URLs are not valid GitHub repository URLs:
+   - https://wokwi.com/projects/447983687789484033 (line 39)
+     Error: Wokwi project URL (not a GitHub repository)
+   - https://wokwi.com/projects/447983049312483329 (line 46)
+     Error: Wokwi project URL (not a GitHub repository)
+   - https://wokwi.com/projects/447983049312483329 (line 46)
+     Error: Wokwi project URL (not a GitHub repository)
+
+🔒 Private or Inaccessible Repositories (1):
+   These repositories are private, not found, or inaccessible:
+   - https://github.com/CjDippolito1615/ECSE-Class-24-Activity-.git (line 27)
+     Error: Repository not found during clone
+
+⚠️  Processing Errors (56):
+   These repositories had errors during processing:
+   - https://github.com/TinyTapeout/tt-chip-rom (line 1)
+     Error Type: harden_error
+     Message: Failed to harden project
+   - https://github.com/TinyTapeout/ttsky25b-factory-test (line 2)
+     Error Type: harden_error
+     Message: Failed to harden project
+   - https://github.com/albert-battagliotti-iv-stack/intro-to-esce-1010-1118 (line 3)
+     Error Type: harden_error
+     Message: Failed to harden project
+   - https://github.com/Dodecah3dron/IC-Design-Submission-4bit-s-up-counter (line 4)
+     Error Type: harden_error
+     Message: Failed to harden project
+   - https://github.com/madelyndaleo/4-bit-asynchronous-adder (line 5)
+     Error Type: harden_error
+     Message: Failed to harden project
+   - https://github.com/bit-Boys/FullOneBitAdder (line 6)
+     Error Type: harden_error
+     Message: Failed to harden project
+   - https://github.com/jaredlesk/ECSE-LAB-4B-Circuit-Design (line 7)
+     Error Type: harden_error
+     Message: Failed to harden project
+   - https://github.com/webwizardsaanvi/7-segment-display (line 8)
+     Error Type: harden_error
+     Message: Failed to harden project
+   - https://github.com/garywong12345/4-bit-asynchronous-up-counter.git (line 9)
+     Error Type: harden_error
+     Message: Failed to harden project
+   - https://github.com/Usauce/Lab-4A (line 10)
+     Error Type: harden_error
+     Message: Failed to harden project
+   - https://github.com/davidtverskoy/Intro-to-ECSE-IC-design-submission (line 11)
+     Error Type: harden_error
+     Message: Failed to harden project
+   - https://github.com/42millionpeople/ECSE-1010_Lab-4_7-Segment-Decoder (line 12)
+     Error Type: harden_error
+     Message: Failed to harden project
+   - https://github.com/hung-xuan-ngo-savg/2-bits-magnitude-comparator.git (line 13)
+     Error Type: harden_error
+     Message: Failed to harden project
+   - https://github.com/lockmunter-collab/IC-Design-Submission (line 14)
+     Error Type: harden_error
+     Message: Failed to harden project
+   - https://github.com/cbucher834/Wokwinov21 (line 15)
+     Error Type: harden_error
+     Message: Failed to harden project
+   - https://github.com/LeeASC10679/4-bit-synchronous-up-counter-using-T-flip-flop-ICs- (line 16)
+     Error Type: harden_error
+     Message: Failed to harden project
+   - https://github.com/brandonm1026/Class-24-Activity (line 17)
+     Error Type: harden_error
+     Message: Failed to harden project
+   - https://github.com/DJ-Fortissimo/Intro-to-ECSE-Lab-4-Bit-Counter (line 18)
+     Error Type: harden_error
+     Message: Failed to harden project
+   - https://github.com/entropicentity/Traffic-Toggling-IC (line 19)
+     Error Type: harden_error
+     Message: Failed to harden project
+   - https://github.com/technical-0/intro-to-ecse-demo-1031 (line 20)
+     Error Type: harden_error
+     Message: Failed to harden project
+   - https://github.com/Roniel-Peralta/4-Bit-Counter-11-14 (line 35)
+     Error Type: harden_error
+     Message: Failed to harden project
+   - https://github.com/jnldzg1013gmailcom/1-bit-adder-circuit (line 22)
+     Error Type: harden_error
+     Message: Failed to harden project
+   - https://github.com/notgzelle/1-bit-full-adder-IC-design-submission (line 23)
+     Error Type: harden_error
+     Message: Failed to harden project
+   - https://github.com/nonkayra/ECSE-4B.git (line 24)
+     Error Type: harden_error
+     Message: Failed to harden project
+   - https://github.com/sgunth29/IC-Design-Class-Activity-24 (line 25)
+     Error Type: harden_error
+     Message: Failed to harden project
+   - https://github.com/jodonnell2406/ecse-wokwi-classwork (line 26)
+     Error Type: harden_error
+     Message: Failed to harden project
+   - https://github.com/ethansam9/2-Bit-Adder (line 28)
+     Error Type: harden_error
+     Message: Failed to harden project
+   - https://github.com/nhoj98/intro-to-ecse-1010-10-31-demo (line 29)
+     Error Type: harden_error
+     Message: Failed to harden project
+   - https://github.com/aidenatri-png/ecse-chip (line 30)
+     Error Type: harden_error
+     Message: Failed to harden project
+   - https://github.com/ryan718585/4-bit-ring-counter (line 31)
+     Error Type: harden_error
+     Message: Failed to harden project
+   - https://github.com/ohenem/Intro-to-ECSE---Lab-4B---JK-Flip-Flop-Circuit-1- (line 32)
+     Error Type: harden_error
+     Message: Failed to harden project
+   - https://github.com/isiahgg/Isiah-Micheal-Lab-4A (line 33)
+     Error Type: harden_error
+     Message: Failed to harden project
+   - https://github.com/hung-xuan-ngo-savg/2-bits-magnitude-comparator (line 34)
+     Error Type: harden_error
+     Message: Failed to harden project
+   - https://github.com/Roniel-Peralta/4-Bit-Counter-11-14 (line 35)
+     Error Type: harden_error
+     Message: Failed to harden project
+   - https://github.com/atscosmo/lab4 (line 36)
+     Error Type: harden_error
+     Message: Failed to harden project
+   - https://github.com/dseligrpi/ECSEActivity24 (line 37)
+     Error Type: config_error
+     Message: Failed to create user configuration
+   - https://github.com/henevans25/wokwimultiplexor (line 38)
+     Error Type: harden_error
+     Message: Failed to harden project
+   - https://github.com/computersandrew/Class-24-Activity-IC-Design-Submission.git (line 40)
+     Error Type: harden_error
+     Message: Failed to harden project
+   - https://github.com/MylesKocsis/7-Segment-Display-Intro-to-ECSE (line 41)
+     Error Type: harden_error
+     Message: Failed to harden project
+   - https://github.com/Peter3233/-IC-Design-Submission---one-bit-full-adder.git (line 42)
+     Error Type: harden_error
+     Message: Failed to harden project
+   - https://github.com/jaredierardi/IC-Design (line 43)
+     Error Type: harden_error
+     Message: Failed to harden project
+   - https://github.com/mattsarkar10/IC-Design (line 45)
+     Error Type: harden_error
+     Message: Failed to harden project
+   - https://github.com/elijahrpulga/ECSE-Lab_4A.git (line 47)
+     Error Type: harden_error
+     Message: Failed to harden project
+   - https://github.com/patela19-rpi/lab-4-up-counter (line 48)
+     Error Type: harden_error
+     Message: Failed to harden project
+   - https://github.com/elenidough/Seven-Segment-Decoder- (line 49)
+     Error Type: harden_error
+     Message: Failed to harden project
+   - https://github.com/Rodyker/intro-to-ecse-IC (line 50)
+     Error Type: harden_error
+     Message: Failed to harden project
+   - https://github.com/jeaink0607/lab4b (line 51)
+     Error Type: harden_error
+     Message: Failed to harden project
+   - https://github.com/jacknotaro7/JackNotaro (line 52)
+     Error Type: harden_error
+     Message: Failed to harden project
+   - https://github.com/jpetrarca4/ECSE-1010-IC-Design (line 53)
+     Error Type: harden_error
+     Message: Failed to harden project
+   - https://github.com/melissagdeluise-png/ecse-2bit-full-adder-circuit.git (line 54)
+     Error Type: harden_error
+     Message: Failed to harden project
+   - https://github.com/nick-gl/Lab_4A_adder (line 55)
+     Error Type: harden_error
+     Message: Failed to harden project
+   - https://github.com/orbitle/ECSE1010-Class-24-Activity (line 56)
+     Error Type: harden_error
+     Message: Failed to harden project
+   - https://github.com/tommybarker2/Wokwi-Template (line 57)
+     Error Type: harden_error
+     Message: Failed to harden project
+   - https://github.com/Xandrosy/IC-Design (line 58)
+     Error Type: harden_error
+     Message: Failed to harden project
+   - https://github.com/elin20-hub/lab4b (line 59)
+     Error Type: harden_error
+     Message: Failed to harden project
+   - https://github.com/Roba250/Intro-to-ECSE-3 (line 60)
+     Error Type: harden_error
+     Message: Failed to harden project
+
+============================================================
+📈 Summary Statistics
+============================================================
+Total URLs processed: 60
+✅ Successful: 0 (0%)
+❌ Invalid URLs: 3 (5%)
+🔒 Private/Inaccessible: 1 (1%)
+⚠️  Processing Errors: 56 (93%)

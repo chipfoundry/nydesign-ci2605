@@ -1,0 +1,35 @@
+============================================================
+TinyTapeout Project Processing Report
+============================================================
+Generated: 2026-05-23 09:53:15
+Working Directory: /Users/jeffdi/Projects/nydesign/nydesign-ci2605
+
+
+============================================================
+📊 Processing Summary
+============================================================
+Total projects: 2
+✅ Successful: 0
+❌ Failed: 2
+
+============================================================
+📋 Detailed Failure Report
+============================================================
+
+⚠️  Processing Errors (2):
+   These repositories had errors during processing:
+   - https://github.com/Otapan-beer/S-R_latch
+     Error Type: harden_error
+     Message: Failed to harden project
+   - https://github.com/johnjacob1240/Lab-4B-IC-Designing
+     Error Type: harden_error
+     Message: Failed to harden project
+
+============================================================
+📈 Summary Statistics
+============================================================
+Total URLs processed: 2
+✅ Successful: 0 (0%)
+❌ Invalid URLs: 0 (0%)
+🔒 Private/Inaccessible: 0 (0%)
+⚠️  Processing Errors: 2 (100%)

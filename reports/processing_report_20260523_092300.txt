@@ -1,0 +1,105 @@
+============================================================
+TinyTapeout Project Processing Report
+============================================================
+Generated: 2026-05-23 09:23:00
+Working Directory: /Users/jeffdi/Projects/nydesign/nydesign-ci2605
+Input File: projects.txt
+
+
+============================================================
+📊 Processing Summary
+============================================================
+Total projects: 25
+✅ Successful: 1
+❌ Failed: 24
+
+✅ Successfully processed projects (1):
+   - https://github.com/TinyTapeout/tt-chip-rom (line 1)
+
+============================================================
+📋 Detailed Failure Report
+============================================================
+
+⚠️  Processing Errors (24):
+   These repositories had errors during processing:
+   - https://github.com/TinyTapeout/ttsky25b-factory-test (line 2)
+     Error Type: harden_error
+     Message: Failed to harden project
+   - https://github.com/A3TH0N/Better-DLatch (line 3)
+     Error Type: harden_error
+     Message: Failed to harden project
+   - https://github.com/Manofsteel360/JK-Flip-Flop-IC (line 4)
+     Error Type: harden_error
+     Message: Failed to harden project
+   - https://github.com/EnzoRap117/ECSE-1010-Lab-4-Circuit (line 5)
+     Error Type: harden_error
+     Message: Failed to harden project
+   - https://github.com/lordofthebees-0/ECSE_Lab4A_ICDesign_CNHD (line 6)
+     Error Type: harden_error
+     Message: Failed to harden project
+   - https://github.com/Otapan-beer/S-R_latch (line 7)
+     Error Type: harden_error
+     Message: Failed to harden project
+   - https://github.com/OrangeTangy/BinaryAdderECSE1010 (line 8)
+     Error Type: harden_error
+     Message: Failed to harden project
+   - https://github.com/arianat1300-dot/lab_4_full_adder (line 9)
+     Error Type: harden_error
+     Message: Failed to harden project
+   - https://github.com/johnjacob1240/Lab-4B-IC-Designing (line 10)
+     Error Type: harden_error
+     Message: Failed to harden project
+   - https://github.com/arnavbhatnagar50/class-24-activity (line 11)
+     Error Type: harden_error
+     Message: Failed to harden project
+   - https://github.com/KlausWebs07/1_bit_binary_magnitude_comparitor-Docs (line 12)
+     Error Type: harden_error
+     Message: Failed to harden project
+   - https://github.com/brownd21/dLatch (line 13)
+     Error Type: harden_error
+     Message: Failed to harden project
+   - https://github.com/g3merald/ECSE-IC-Design-Submission.git (line 14)
+     Error Type: harden_error
+     Message: Failed to harden project
+   - https://github.com/jrydert/ecse-activity-24 (line 15)
+     Error Type: harden_error
+     Message: Failed to harden project
+   - https://github.com/colton-perry/ECSE-1010-CHIP-DESIGN (line 16)
+     Error Type: harden_error
+     Message: Failed to harden project
+   - https://github.com/Kooskoos1234/ECSE_1010_IC_Design_Demo (line 17)
+     Error Type: harden_error
+     Message: Failed to harden project
+   - https://github.com/githubernam/full-adder_chip (line 18)
+     Error Type: harden_error
+     Message: Failed to harden project
+   - https://github.com/jeanelle6/ECSE1010_2bitAdder_ICdesign.git (line 19)
+     Error Type: harden_error
+     Message: Failed to harden project
+   - https://github.com/darwindesilva/ECSE_1010_bit_comparator (line 21)
+     Error Type: harden_error
+     Message: Failed to harden project
+   - https://github.com/Jo1673/Generic-Tic-Tac-Toe-Game (line 22)
+     Error Type: harden_error
+     Message: Failed to harden project
+   - https://github.com/machine-blount/Generic-PWM-D-Shot-Converter (line 23)
+     Error Type: harden_error
+     Message: Failed to harden project
+   - https://github.com/hung-xuan-ngo-savg/tt-boxcar-averager.git (line 24)
+     Error Type: harden_error
+     Message: Failed to harden project
+   - https://github.com/Taz33m/tiny-sentinel (line 25)
+     Error Type: harden_error
+     Message: Failed to harden project
+   - https://github.com/entropicentity/Safe-ASIC (line 26)
+     Error Type: harden_error
+     Message: Failed to harden project
+
+============================================================
+📈 Summary Statistics
+============================================================
+Total URLs processed: 25
+✅ Successful: 1 (4%)
+❌ Invalid URLs: 0 (0%)
+🔒 Private/Inaccessible: 0 (0%)
+⚠️  Processing Errors: 24 (96%)
